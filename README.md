@@ -65,16 +65,16 @@ The dashboard analyzes historical data for:
 ## Dashboard Screenshots
 
 ### Market Overview
-![Market Overview](Screenshots/Page1_MarketOverview.png)
+![Market Overview](https://github.com/pihugarg/Cryptocurrency-Market-Intelligence-Dashboard/blob/main/assets/Market%20Overview.png)
 
 ### Performance Analysis
-![Performance Analysis](Screenshots/Page2_PerformanceAnalysis.png)
+![Performance Analysis](https://github.com/pihugarg/Cryptocurrency-Market-Intelligence-Dashboard/blob/main/assets/Performance%20Analysis.png)
 
 ### Risk & Volatility Analysis
-![Risk Analysis](Screenshots/Page3_RiskAnalysis.png)
+![Risk Analysis](https://github.com/pihugarg/Cryptocurrency-Market-Intelligence-Dashboard/blob/main/assets/Risk%20and%20Volatility%20Analysis.png)
 
 ### Investment Simulator & Portfolio Insights
-![Investment Insights](Screenshots/Page4_InvestmentInsights.png)
+![Investment Insights](https://github.com/pihugarg/Cryptocurrency-Market-Intelligence-Dashboard/blob/main/assets/Portfolio%20Insights.png)
 
 ---
 
